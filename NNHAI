@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nuôi Tôi – NNHAI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">🍲</div>
+        <div class="site-name">Nuôi Tôi – NNHAI</div>
+      </div>
+      <button class="btn btn-primary pill">Ủng hộ ngay</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Gói ủng hộ</h1>
+    <p class="subtitle">Chọn gói phù hợp để góp phần vào cuộc sống của Hải 😎</p>
+
+    <section class="plans">
+
+      <!-- BASIC -->
+      <article class="plan-card">
+        <div class="plan-head">
+          <h3>Gói Cơ Bản</h3>
+          <p class="price"><span>450.000đ</span> / 3 tháng</p>
+        </div>
+        <ul class="features">
+          <li><strong>Trà sữa:</strong> 45 ly</li>
+          <li><strong>Cơm văn phòng:</strong> 60 bữa</li>
+          <li><strong>Xăng xe:</strong> Không</li>
+          <li><strong>Netflix:</strong> Dùng chung</li>
+          <li><strong>Ảnh cập nhật:</strong> Có thể có</li>
+        </ul>
+        <button class="btn btn-ghost">Chọn gói này</button>
+      </article>
+
+      <!-- STANDARD -->
+      <article class="plan-card popular">
+        <div class="badge">Phổ biến nhất</div>
+        <div class="plan-head">
+          <h3>Gói Tiêu Chuẩn</h3>
+          <p class="price"><span>1.450.000đ</span> / năm</p>
+        </div>
+        <ul class="features">
+          <li><strong>Trà sữa:</strong> Không giới hạn</li>
+          <li><strong>Cơm văn phòng:</strong> 365 bữa</li>
+          <li><strong>Xăng xe:</strong> 5 triệu/năm</li>
+          <li><strong>Netflix Premium:</strong> Có</li>
+          <li><strong>Ảnh cập nhật:</strong> Mỗi tháng</li>
+          <li><strong>Mã Nuôi Tôi:</strong> Độc quyền</li>
+        </ul>
+        <button class="btn btn-primary">Chọn gói này</button>
+      </article>
+
+      <!-- VIP -->
+      <article class="plan-card">
+        <div class="plan-head">
+          <h3>Gói VIP</h3>
+          <p class="price"><span>5.000.000đ</span> / năm</p>
+        </div>
+        <ul class="features">
+          <li><strong>Tất cả gói Tiêu Chuẩn</strong></li>
+          <li><strong>Starbucks:</strong> Mỗi ngày</li>
+          <li><strong>Ăn nhà hàng:</strong> 2 lần/tháng</li>
+          <li><strong>Du lịch:</strong> 1 chuyến/năm</li>
+          <li><strong>Tên trên website:</strong> Có thể</li>
+          <li><strong>Video call:</strong> Mỗi quý</li>
+        </ul>
+        <button class="btn btn-ghost">Chọn gói này</button>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Nuôi Tôi – NNHAI</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
